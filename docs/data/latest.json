@@ -1,24 +1,24 @@
 {
- "collected_at": "2026-12-21T16:22:33+11:00",
+ "collected_at": "2026-12-22T09:33:16+11:00",
  "seed": false,
  "boc": {
   "usd": 670.83,
   "aud": 433.77,
-  "published_at": "2026/12/21 12:50:36",
+  "published_at": "2026/12/22 05:30:00",
   "published_tz": "北京时间",
   "ok": true,
   "error": null,
-  "last_success": "2026-12-21T16:22:33+11:00"
+  "last_success": "2026-12-22T09:33:16+11:00"
  },
  "moneychain": {
-  "quoted_at": "12-17 13:17 悉尼时间",
-  "aud_vip_buy": 4.3065,
-  "aud_vip_sell": 4.4395,
-  "usd_buy": 6.6778,
-  "usd_sell": 6.9119,
+  "quoted_at": "12-22 09:33 悉尼时间",
+  "aud_vip_buy": 4.3424,
+  "aud_vip_sell": 4.4824,
+  "usd_buy": 6.6749,
+  "usd_sell": 6.909,
   "usd_is_vip": false,
-  "ok": false,
-  "error": "Moneychain: row 澳元→人民币 not found (must_vip=True)",
-  "last_success": "2026-12-17T13:17:45+11:00"
+  "ok": true,
+  "error": null,
+  "last_success": "2026-12-22T09:33:16+11:00"
  }
 }
